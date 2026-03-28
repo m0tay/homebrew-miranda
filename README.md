@@ -1,18 +1,15 @@
-# M0tay Miranda
+# homebrew-miranda
 
-## How do I install these formulae?
+Homebrew tap for the [Miranda programming language](http://miranda.org.uk) — a pure, non-strict, polymorphic, higher-order functional language designed by David Turner in 1983-6, and the main inspiration for Haskell.
 
-`brew install m0tay/miranda/<formula>`
-
-Or `brew tap m0tay/miranda` and then `brew install <formula>`.
-
-Or, in a `brew bundle` `Brewfile`:
-
-```ruby
-tap "m0tay/miranda"
-brew "<formula>"
+## Install
+```sh
+brew tap m0tay/miranda
+brew install miranda
 ```
 
-## Documentation
-
-`brew help`, `man brew` or check [Homebrew's documentation](https://docs.brew.sh).
+## Usage
+```sh
+mira        # start interactive REPL
+mira file.m # load a script
+```
